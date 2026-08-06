@@ -1,0 +1,391 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Aarav Mehta",
+      "email": "customer@homehub.com",
+      "password": "password123",
+      "phone": "9876543210",
+      "role": "customer",
+      "city": "Mumbai",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80"
+    },
+    {
+      "id": "u2",
+      "name": "Priya Sharma",
+      "email": "admin@homehub.com",
+      "password": "admin123",
+      "phone": "9876500000",
+      "role": "admin",
+      "city": "Bengaluru",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80"
+    },
+    {
+      "id": "u3",
+      "name": "Neha Kapoor",
+      "email": "neha@example.com",
+      "password": "password123",
+      "phone": "9123456780",
+      "role": "customer",
+      "city": "Delhi",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80"
+    },
+    {
+      "id": "6FaCp-HW9-g",
+      "role": "customer",
+      "city": "",
+      "avatar": "",
+      "name": "sai kri",
+      "email": "iamsaaaii20@gmail.com",
+      "phone": "8848261193",
+      "password": "SAIkrishna@123"
+    },
+    {
+      "id": "zXAwGg28Irg",
+      "role": "customer",
+      "city": "calicut",
+      "avatar": "",
+      "name": "Sai",
+      "email": "sai@example.com",
+      "phone": "637235666",
+      "password": "Password@123"
+    }
+  ],
+  "agents": [
+    {
+      "id": "a1",
+      "name": "Rohan Iyer",
+      "email": "rohan@homehub.com",
+      "phone": "9000011111",
+      "city": "Mumbai",
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=300&q=80"
+    },
+    {
+      "id": "a2",
+      "name": "Sara Khan",
+      "email": "sara@homehub.com",
+      "phone": "9000022222",
+      "city": "Bengaluru",
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=300&q=80"
+    },
+    {
+      "id": "a3",
+      "name": "Vikram Rao",
+      "email": "vikram@homehub.com",
+      "phone": "9000033333",
+      "city": "Delhi",
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=300&q=80"
+    }
+  ],
+  "properties": [
+    {
+      "id": "p1",
+      "title": "Skyline Serenity Apartment",
+      "price": 18500000,
+      "city": "Mumbai",
+      "location": "Bandra West",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "area": 1650,
+      "type": "Apartment",
+      "listingType": "Sale",
+      "rating": 4.8,
+      "createdAt": "2026-07-22",
+      "agentId": "a1",
+      "featured": true,
+      "images": [
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1600566753151-384129cf4e3e?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "description": "A sunlit high-floor apartment with sea breeze, premium finishes, and generous entertaining spaces.",
+      "amenities": [
+        "Pool",
+        "Gym",
+        "Parking",
+        "Security",
+        "Clubhouse"
+      ],
+      "nearby": [
+        "Bandra Station",
+        "Carter Road",
+        "Lilavati Hospital"
+      ],
+      "specifications": {
+        "facing": "West",
+        "floor": "18 of 24",
+        "furnishing": "Semi furnished"
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Palm Grove Villa",
+      "price": 320000,
+      "city": "Goa",
+      "location": "Assagao",
+      "bedrooms": 4,
+      "bathrooms": 5,
+      "area": 4200,
+      "type": "Villa",
+      "listingType": "Rent",
+      "rating": 4.9,
+      "createdAt": "2026-07-29",
+      "agentId": "a1",
+      "featured": true,
+      "images": [
+        "https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1613977257592-4871e5fcd7c4?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "description": "A private villa with tropical landscaping, chef-ready kitchen, pool deck, and work-from-anywhere corners.",
+      "amenities": [
+        "Private Pool",
+        "Garden",
+        "Power Backup",
+        "Pet Friendly"
+      ],
+      "nearby": [
+        "Mapusa Market",
+        "Anjuna Beach",
+        "MOPA Airport"
+      ],
+      "specifications": {
+        "facing": "East",
+        "floor": "Ground + 1",
+        "furnishing": "Fully furnished"
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Urban Nest Studio Office",
+      "price": 95000,
+      "city": "Bengaluru",
+      "location": "Indiranagar",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "area": 900,
+      "type": "Office",
+      "listingType": "Rent",
+      "rating": 4.6,
+      "createdAt": "2026-07-16",
+      "agentId": "a2",
+      "featured": false,
+      "images": [
+        "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "description": "A flexible office studio near cafes, metro access, and startup hubs.",
+      "amenities": [
+        "Conference Room",
+        "WiFi",
+        "Pantry",
+        "Lift"
+      ],
+      "nearby": [
+        "Indiranagar Metro",
+        "100 Feet Road",
+        "CMH Hospital"
+      ],
+      "specifications": {
+        "facing": "North",
+        "floor": "3 of 5",
+        "furnishing": "Fully furnished"
+      }
+    },
+    {
+      "id": "p4",
+      "title": "Green Meadows House",
+      "price": 14500000,
+      "city": "Pune",
+      "location": "Baner",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "area": 2100,
+      "type": "House",
+      "listingType": "Sale",
+      "rating": 4.5,
+      "createdAt": "2026-07-10",
+      "agentId": "a3",
+      "featured": false,
+      "images": [
+        "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "description": "A calm family home with leafy streets, private terrace, and excellent school access.",
+      "amenities": [
+        "Terrace",
+        "Parking",
+        "Security",
+        "Solar Water"
+      ],
+      "nearby": [
+        "Balewadi High Street",
+        "Jupiter Hospital",
+        "Orchid School"
+      ],
+      "specifications": {
+        "facing": "South",
+        "floor": "Ground + 2",
+        "furnishing": "Unfurnished"
+      }
+    },
+    {
+      "id": "p5",
+      "title": "Capital Square Commercial",
+      "price": 28000000,
+      "city": "Delhi",
+      "location": "Saket",
+      "bedrooms": 0,
+      "bathrooms": 4,
+      "area": 3100,
+      "type": "Commercial",
+      "listingType": "Sale",
+      "rating": 4.7,
+      "createdAt": "2026-07-25",
+      "agentId": "a3",
+      "featured": true,
+      "images": [
+        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "description": "A premium commercial floor with high visibility, modern systems, and flexible office layouts.",
+      "amenities": [
+        "Lift",
+        "Parking",
+        "Security",
+        "Cafeteria"
+      ],
+      "nearby": [
+        "Select Citywalk",
+        "Saket Metro",
+        "Max Hospital"
+      ],
+      "specifications": {
+        "facing": "East",
+        "floor": "5 of 10",
+        "furnishing": "Bare shell"
+      }
+    },
+    {
+      "id": "p6",
+      "title": "Lakeview Luxe Apartment",
+      "price": 22500000,
+      "city": "Bengaluru",
+      "location": "Hebbal",
+      "bedrooms": 4,
+      "bathrooms": 4,
+      "area": 2400,
+      "type": "Apartment",
+      "listingType": "Sale",
+      "rating": 4.9,
+      "createdAt": "2026-08-01",
+      "agentId": "a2",
+      "featured": true,
+      "images": [
+        "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1600607687644-c7171b42498b?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "description": "An elegant lake-facing residence with double-height living, smart-home features, and resort amenities.",
+      "amenities": [
+        "Lake View",
+        "Pool",
+        "Gym",
+        "Kids Zone",
+        "Parking"
+      ],
+      "nearby": [
+        "Manyata Tech Park",
+        "Hebbal Flyover",
+        "Aster CMI"
+      ],
+      "specifications": {
+        "facing": "North-East",
+        "floor": "21 of 32",
+        "furnishing": "Semi furnished"
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "id": "r1",
+      "propertyId": "p1",
+      "userId": "u1",
+      "userName": "Aarav Mehta",
+      "rating": 5,
+      "comment": "Excellent location and a beautifully maintained apartment."
+    },
+    {
+      "id": "r2",
+      "propertyId": "p2",
+      "userId": "u3",
+      "userName": "Neha Kapoor",
+      "rating": 5,
+      "comment": "The villa is quiet, spacious, and perfect for long stays."
+    },
+    {
+      "id": "r3",
+      "propertyId": "p6",
+      "userId": "u1",
+      "userName": "Aarav Mehta",
+      "rating": 4,
+      "comment": "Great views and premium amenities."
+    }
+  ],
+  "wishlist": [
+    {
+      "id": "w1",
+      "userId": "u1",
+      "propertyId": "p1"
+    },
+    {
+      "id": "w2",
+      "userId": "u1",
+      "propertyId": "p6"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "b1",
+      "userId": "u1",
+      "propertyId": "p1",
+      "name": "Aarav Mehta",
+      "phone": "9876543210",
+      "email": "customer@homehub.com",
+      "date": "2026-08-12",
+      "time": "11:00",
+      "message": "I would like a weekend visit.",
+      "status": "approved",
+      "createdAt": "2026-08-01"
+    },
+    {
+      "id": "b2",
+      "userId": "u3",
+      "propertyId": "p2",
+      "name": "Neha Kapoor",
+      "phone": "9123456780",
+      "email": "neha@example.com",
+      "date": "2026-08-14",
+      "time": "16:00",
+      "message": "Please share parking details.",
+      "status": "pending",
+      "createdAt": "2026-08-03"
+    },
+    {
+      "name": "Sai",
+      "phone": "8848261193",
+      "email": "sai@example.com",
+      "date": "2026-08-14",
+      "time": "00:56",
+      "message": "I want booking",
+      "userId": "zXAwGg28Irg",
+      "propertyId": "p6",
+      "id": "GfjPmXvpmlk",
+      "status": "pending",
+      "createdAt": "2026-08-06"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
