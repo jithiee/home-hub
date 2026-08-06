@@ -34,7 +34,7 @@ export default function Home() {
         <img className="absolute inset-0 h-full w-full object-cover opacity-55" src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1800&q=80" alt="Modern home" />
         <div className="container-pad relative flex min-h-[620px] items-center">
           <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} className="max-w-3xl text-white">
-            <h1 className="text-5xl font-black leading-tight md:text-7xl">HomeHub</h1>
+            <h1 className="text-5xl font-black leading-tight md:text-7xl">HomeHubddddd</h1>
             <p className="mt-5 max-w-2xl text-lg text-white/90 md:text-xl">Discover verified homes, villas, offices, and commercial spaces with seamless booking and smart comparisons.</p>
             <form onSubmit={search} className="mt-8 flex flex-col gap-3 rounded-lg bg-white p-3 shadow-soft sm:flex-row">
               <input className="input border-0 text-slate-900 focus:ring-brand-100" name="search" placeholder="Search by property, city, or location" />
